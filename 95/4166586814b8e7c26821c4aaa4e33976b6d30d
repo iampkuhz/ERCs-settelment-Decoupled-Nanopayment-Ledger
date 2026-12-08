@@ -1,0 +1,19 @@
+assets/eip-8494/rollup.svg
+  s_e02c4dc8b3f8f1::t_e8be7091f78ed8 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "954166586814b8e7c26821c4aaa4e33976b6d30d",
+  "prompts": {},
+  "sessions": {
+    "s_e02c4dc8b3f8f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253ab-b4ee-73e2-ac47-240651db72ac",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "菲皮 <hanzhe.hz@ant-intl.com>"
+    }
+  }
+}
